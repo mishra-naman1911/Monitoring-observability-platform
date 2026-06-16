@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+
+.idea/
+.vscode/
+
+*.log
+
+grafana-data/
+prometheus-data/
+
+.DS_Store
